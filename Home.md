@@ -1,1 +1,1 @@
-Welcome to the techlink-api wiki!
+TechLink é uma plataforma que conecta desenvolvedores voluntários a ONGs que precisam de apoio tecnológico. O sistema permite o cadastro de ONGs, criação de projetos e aplicação de voluntários interessados. As colaborações são acompanhadas por status e finalizadas com a geração de certificado. É uma solução social e educativa, ideal para integrar tecnologia e impacto positivo. Desenvolvido com Spring Boot em arquitetura monolítica por camadas.
